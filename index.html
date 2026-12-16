@@ -405,7 +405,7 @@
         <span class="chip__tag">What I do for work</span>
         <span class="chip__body">
           <span class="chip__name">Rivanorth</span>
-          <span class="chip__desc">Data leak monitoring</span>
+          <span class="chip__desc">Dark web monitoring</span>
         </span>
         <svg class="chip__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
       </a>
@@ -473,6 +473,11 @@
         </div>
         <p class="talk__title">Dumpster Diving for AI Agent Data Leaks</p>
         <p class="talk__location">Perth, Australia</p>
+        <div class="talk__video">
+          <button type="button" class="talk__play" data-video-id="wcn0qSIai-I" data-video-start="15418" data-video-title="BSides Perth — Dumpster Diving for AI Agent Data Leaks" aria-label="Play video: Dumpster Diving for AI Agent Data Leaks at BSides Perth">
+            <img src="images/talks/bsides-perth-2026-talk.jpg" alt="Speaking at BSides Perth 2026 beneath two projector screens showing the Dumpster Diving for AI Agent Data Leaks slides." loading="lazy">
+          </button>
+        </div>
       </article>
 
       <article class="talk talk--upcoming" data-date="2026-11-18">
@@ -482,6 +487,18 @@
         </div>
         <p class="talk__title">Cybercrime Revenue Streams and Money Laundering Techniques</p>
         <p class="talk__location">Perth, Australia</p>
+        <div class="talk__media">
+          <img src="images/talks/perthsec-2026-talk.jpg" alt="On stage at AISA PerthSEC 2026, pointing at a slide comparing obfuscation and anonymisation of cryptocurrency transactions." loading="lazy">
+        </div>
+      </article>
+
+      <article class="talk talk--upcoming" data-date="2027-02-18">
+        <div class="talk__top">
+          <h3 class="talk__conference">Fin365 Symphony Conference</h3>
+          <span class="talk__date">Feb 17–18, 2027</span>
+        </div>
+        <p class="talk__title">Cyber Threat Report</p>
+        <p class="talk__location">Melbourne, Australia</p>
       </article>
     </div>
 
@@ -680,8 +697,10 @@
         btn.addEventListener('click', function () {
           var id = btn.getAttribute('data-video-id');
           if (!/^[\w-]{11}$/.test(id)) return;
+          var start = btn.getAttribute('data-video-start');
           var iframe = document.createElement('iframe');
-          iframe.src = 'https://www.youtube.com/embed/' + id + '?autoplay=1';
+          iframe.src = 'https://www.youtube.com/embed/' + id + '?autoplay=1' +
+            (/^\d+$/.test(start) ? '&start=' + start : '');
           iframe.title = btn.getAttribute('data-video-title') || 'Video';
           iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
           iframe.setAttribute('allowfullscreen', '');
