@@ -19,8 +19,9 @@ Lightweight personal website to showcase identity, social presence, speaking exp
 - Upcoming talks with dark card styling, auto-moved to past when date passes
 - Past talks with embedded YouTube videos where available
 - Current entries:
-  - AISA PerthSEC (Nov 18, 2026) — Upcoming — Cybercrime Revenue Streams and Money Laundering Techniques
-  - BSides Perth (Nov 13, 2026) — Upcoming — Dumpster Diving for AI Agent Data Leaks
+  - Fin365 Symphony Conference Melbourne (Feb 17–18, 2027) — Upcoming — Cyber Threat Report
+  - AISA PerthSEC (Nov 18, 2026) — Cybercrime Revenue Streams and Money Laundering Techniques — talk photo
+  - BSides Perth (Nov 13, 2026) — Dumpster Diving for AI Agent Data Leaks — photo poster, click-to-play YouTube livestream recording starting at 15418s
   - AISA CyberCon Melbourne (Oct 14, 2026) — Upcoming — Tracking Third-Party Data Theft Across the Dark Web
   - AISA CyberCon Melbourne (Oct 15, 2026) — Upcoming — How AI Agents Are Leaking Your Secrets
   - AISA CyberCon Melbourne (Oct 16, 2026) — Upcoming — Cybercrime Revenue Streams and Money Laundering Techniques
